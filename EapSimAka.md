@@ -70,17 +70,16 @@ since the AUTN provided by `rlm_sim_files` is constant. Therefore check `EF_Auth
 
 On a ubuntu machine get freeradius sources via (first change to the directory where you want to store the sources)
 ```
-sudo apt-get source freeradius
+apt-get source freeradius
 ```
 Get the build dependencies
 ```
-sudo apt-get build-dep freeradius
+apt-get build-dep freeradius
 ```
 A freeradius source directory will be created e.g. freeradius-2.1.9-dfsg.
 
-Change the ownership to your development account and the goto the source directory.
+Go to the source directory.
 ```
-sudo chown -R <user>:<group> ./freeradius-2.1.9-dfsg
 cd freeradius-2.1.9-dfsg
 ```
 
