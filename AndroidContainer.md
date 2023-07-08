@@ -1,0 +1,1 @@
+[Stackoverflow.](https://stackoverflow.com/questions/19315168/running-docker-on-android)
